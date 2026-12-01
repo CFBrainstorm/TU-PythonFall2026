@@ -10,7 +10,7 @@ Bao Huynh
 
 #### Project title
 
-TODO
+Voyager
 
 ***
 
@@ -18,12 +18,12 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-TODO
+I've learned the basics of Godot and have started implementing basic controls
 
 #### What have you not done for your project yet?
 
-TODO
+I've yet to implement the necessary sprites and additional mechanics that I'm hoping to implement 
 
 #### What problems, if any, have you encountered?
 
-TODO
+I've run into mostly syntax errors and general instances where my current skills aren't enough, so I have to look through libraries and examples to implement the features I want.
