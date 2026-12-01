@@ -2,11 +2,11 @@
 
 #### Your name
 
-TODO
+Chayanne Fonseca
 
 #### Your section leader's name
 
-TODO
+Bao Huynh
 
 #### Project title
 
