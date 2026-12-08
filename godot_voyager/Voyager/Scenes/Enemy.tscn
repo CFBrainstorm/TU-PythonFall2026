@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bhy3rmowaj1o6"]
+
+[ext_resource type="Script" uid="uid://dh01p1vtr4acf" path="res://Scripts/enemy.gd" id="1"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_enemy"]
+radius = 17.0
+
+[node name="Enemy" type="Area2D" unique_id=409809179]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=115555496]
+shape = SubResource("CircleShape2D_enemy")
